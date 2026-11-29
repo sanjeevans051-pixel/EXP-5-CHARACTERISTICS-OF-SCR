@@ -17,12 +17,14 @@ The SCR V-I characteristic consists of forward blocking, forward conduction and 
 4. PIN DIAGRAM / SYMBOL
 SCR terminals:  Anode (A)   |   Gate (G)   |   Cathode (K)
 5. CIRCUIT CONNECTION
+<img width="1600" height="351" alt="EXP 5 diagram" src="https://github.com/user-attachments/assets/2e544d6b-fb6c-4d1d-ba11-95507055e2ec" />
 
 6. 
 The main anode-cathode circuit consists of the regulated DC supply, a 1 kΩ series resistor, an ammeter and the SCR. A voltmeter is connected across the SCR to measure VAK. A separate regulated supply is connected through a 1 kΩ resistor to the gate, with a gate ammeter to measure IG.
  
 Reference circuit diagram from the supplied lab record.
 6. CHARACTERISTIC CURVE
+<img width="1600" height="457" alt="EXP 5 output" src="https://github.com/user-attachments/assets/e83a316d-ae03-4daf-8c4a-1697da1f1029" />
 
 
 
